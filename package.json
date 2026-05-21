@@ -1,0 +1,51 @@
+{
+  "name": "@samiulalimsaad/dev-clean",
+  "version": "1.0.0",
+  "description": "Safely scan and remove dev junk dirs (node_modules, .next, dist, caches, etc.) — cross-platform CLI.",
+  "type": "module",
+  "bin": {
+    "dev-clean": "./bin/dev-clean.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/dev-clean.js"
+  },
+  "keywords": [
+    "cli",
+    "cleanup",
+    "node_modules",
+    "disk-space",
+    "dev",
+    "monorepo",
+    "next",
+    "turbo",
+    "cache",
+    "purge"
+  ],
+  "author": "Saad",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samiulalimsaad/dev-clean.git"
+  },
+  "bugs": {
+    "url": "https://github.com/samiulalimsaad/dev-clean/issues"
+  },
+  "homepage": "https://github.com/samiulalimsaad/dev-clean#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.0.0",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0"
+  }
+}

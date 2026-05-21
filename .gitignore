@@ -1,0 +1,9 @@
+node_modules/
+test-fixture/
+.DS_Store
+*.log
+npm-debug.log*
+.env
+.env.local
+.vscode/
+.idea/
