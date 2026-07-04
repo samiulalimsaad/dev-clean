@@ -7,13 +7,27 @@ Targets `node_modules`, `.next`, `.turbo`, `.cache`, `dist`, `build`, `coverage`
 ## Install
 
 ```bash
-npm install -g @samiulalimsaad/dev-clean
+bun install
 ```
 
-Or run without installing:
+Run from source:
 
 ```bash
-npx @samiulalimsaad/dev-clean --path . --dry-run
+bun run clean --path . --dry-run
+```
+
+Compile a standalone executable:
+
+```bash
+bun run build
+```
+
+The compiled binary is written to `dist/dev-clean` on macOS/Linux or `dist/dev-clean.exe` on Windows. You can copy that file into any directory on the same OS and run it directly.
+
+Optional npm package install:
+
+```bash
+npm install -g @samiulalimsaad/dev-clean
 ```
 
 ## Usage
@@ -87,8 +101,10 @@ dev-clean --path ./repo --json
 
 ## Requirements
 
-Node.js >= 18. Works on Windows, macOS, Linux, WSL.
+Bun >= 1.1 for development/builds. Compiled binaries work standalone on the OS they were built for.
 
 ## License
 
 MIT
+
+
